@@ -1,0 +1,7 @@
+# Windows desktop app with embedded WebView2 UI.
+TikTokLive==7.0.1
+websockets>=14,<16
+pydantic==2.14.0
+pydantic-core==2.50.0
+pywebview==6.2.1
+pyinstaller>=6.17
